@@ -1,0 +1,5 @@
+name: "liquid_glass_android"
+title: "Liquid Glass on Android"
+description: "Apply Apple's iOS 26 Liquid Glass design language to Android apps with real refraction, interactive glass controls and safe fallbacks."
+category: "Work and knowledge"
+include_in_prompt: true
